@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Club & Society Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- --- Header --- -->
+  <header class="header">
+    <h1> Muni University Club & Society Portal</h1>
+    <p style="margin: 6px 0 0 0;">Discover, join, and connect with student clubs and societies</p>
+  </header>
+
+  <!-- --- Main Content --- -->
+  <main class="content">
+    <section class="browse-section">
+      <div class="toolbar">
+        <h2>Browse Clubs</h2>
+        <input type="text" id="search" placeholder="Search for a club..." aria-label="Search for clubs" />
+      </div>
+
+      <div class="clubs-container" id="clubsContainer">
+        <!-- Clubs loaded dynamically via script.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- --- Join Club Modal --- -->
+  <div id="joinModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2 id="modalTitle">Join Club</h2>
+      <form id="joinForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your full name" required />
+
+        <label for="studentNo">Student Number:</label>
+        <input type="text" id="studentNo" placeholder="e.g., MU2025-045" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="yourname@muni.ac.ug" required />
+
+        <label for="reason">Why do you want to join?</label>
+        <textarea id="reason" rows="3" placeholder="Describe your interest briefly" required></textarea>
+
+        <!-- Optional RSVP Section -->
+        <label for="eventRSVP">Interested in any event?</label>
+        <select id="eventRSVP">
+          <option value="">-- Select an upcoming event --</option>
+          <option>Auditions for 'The Lion King'</option>
+          <option>Web Development Workshop</option>
+          <option>Dance Competition</option>
+          <option>Startup Pitch Day</option>
+        </select>
+
+        <button type="submit" class="submit-btn">Send Join Request</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- --- Message/Contact Modal (Optional Messaging Feature) --- -->
+  <div id="messageModal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <span id="closeMessageModal" class="close">&times;</span>
+      <h2 id="messageClubName">Message Club</h2>
+      <form id="messageForm">
+        <label for="messageSender">Your Name:</label>
+        <input type="text" id="messageSender" required />
+
+        <label for="messageEmail">Your Email:</label>
+        <input type="email" id="messageEmail" required />
+
+        <label for="messageText">Message:</label>
+        <textarea id="messageText" rows="3" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- --- Footer --- -->
+  <footer class="footer">
+    <p>© 2025 Muni University | Club & Society Portal</p>
+    <small>Designed for students to explore and connect</small>
+  </footer>
+
+  <!-- --- Script --- -->
+  <script src="script.js"></script>
+
+</body>
+</html>
